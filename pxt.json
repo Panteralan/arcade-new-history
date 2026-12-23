@@ -1,0 +1,60 @@
+{
+    "name": "arcade-history",
+    "version": "0.3.0",
+    "description": "Escenas, diálogos y cinemáticas en español para MakeCode Arcade. Basada en arcade-storytelling de Microsoft (MIT).",
+    "license": "MIT",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "README.md",
+        "historia.ts",
+        "interno_dialog.ts",
+        "interno_menu.ts",
+        "interno_menuState.ts",
+        "interno_message.ts",
+        "interno_move.ts",
+        "interno_sequence.ts",
+        "interno_shapeSprites.ts",
+        "interno_text.ts",
+        "interno_script.ts",
+        "interno_api.ts",
+        "interno_textos.ts",
+        "docs/abrir-pantalla.md",
+        "docs/borrar-textos.md",
+        "docs/botones.md",
+        "docs/caja-a-medida.md",
+        "docs/colores-dialogo.md",
+        "docs/decir.md",
+        "docs/detener.md",
+        "docs/efecto-saltear.md",
+        "docs/escribir.md",
+        "docs/esperar.md",
+        "docs/estilo-dialogo.md",
+        "docs/guiones.md",
+        "docs/hay-escena.md",
+        "docs/iniciar-escena.md",
+        "docs/menu-abierto.md",
+        "docs/mostrar-opciones.md",
+        "docs/mover-baldosa.md",
+        "docs/mover.md",
+        "docs/pausa-paginas.md",
+        "docs/saltear-escena.md",
+        "docs/saltear-escenas.md",
+        "docs/saltear-todas.md",
+        "docs/sonido-texto.md",
+        "docs/sprite-dice.md",
+        "docs/ultima-respuesta-es.md",
+        "docs/ultima-respuesta.md",
+        "docs/vaciar-pantalla.md",
+        "docs/velocidad-texto.md",
+        "docs/volver-pantalla.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
